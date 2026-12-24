@@ -189,7 +189,7 @@ If you find this research useful, please cite:
 @misc{ccg2026,
   title  = {Calibrated Candidate Grounding: Reliable Visual Grounding under Dynamic
             Candidate-Set Shift},
-  author = {TBD},
+  author = {Jianqiu Zheng},
   year   = {2026},
   url    = {https://github.com/AlanAkillove/calibrated-candidate-grounding}
 }
