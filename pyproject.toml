@@ -9,7 +9,7 @@ description = "Calibrated Candidate Grounding: reliable visual grounding under d
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
-authors = [{ name = "AlanAkillove" }]
+authors = [{ name = "Jianqiu Zheng" }]
 dependencies = [
     "numpy>=1.24",
     "torch>=2.1",
